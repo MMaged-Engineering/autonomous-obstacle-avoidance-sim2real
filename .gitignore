@@ -1,0 +1,14 @@
+# MATLAB
+*.asv
+*.mat
+slprj/
+*.mexw64
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# ROS 2 logs
+log/
+build/
+install/
